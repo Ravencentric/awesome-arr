@@ -48,6 +48,7 @@
 
 ## Complimenting Apps
 
+- [arr-checkup](https://github.com/zhangyuanyang3217/arr-checkup) - Read-only CLI that reads your Docker Compose file and explains in plain language why Sonarr/Radarr downloads won't import or copy instead of hardlinking, with copy-pasteable path-mapping fixes.
 - [Arr-scripts](https://github.com/RandomNinjaAtk/arr-scripts) - Extended Container Scripts. Designed to be easily implemented/added to Linuxserver.io containers.
 - [Autobrr](https://autobrr.com/) - The modern autodl-irssi replacement.
 - [Autopulse](https://github.com/dan-online/autopulse) - An automated lightweight service that updates media servers like Plex and Jellyfin based on notifications from media organizers like Sonarr and Radarr.
